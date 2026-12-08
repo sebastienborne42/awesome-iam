@@ -406,6 +406,8 @@ Tools and resources exclusively targeting the [AWS IAM policies](http://docs.aws
 
 - [IAMbic](https://github.com/noqdev/iambic) - 💸 GitOps for IAM. The Terraform of Cloud IAM. IAMbic is a multi-cloud identity and access management (IAM) control plane that centralizes and simplifies cloud access and permissions. It maintains an eventually consistent, human-readable, bi-directional representation of IAM in version control.
 
+- [LeastProof](https://github.com/oriancy/leastproof) - 🆓 Zero-credential local AWS IAM policy and Terraform HCL least-privilege and escalation auditor (36 static rules, SARIF 2.1.0, MIT).
+
 ### Macaroons
 
 A clever curiosity to distribute and delegate authorization.
